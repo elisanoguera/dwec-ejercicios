@@ -14,3 +14,5 @@ las sesiones:
 -   [U3S1. HTML](./U3S1_html.md)
 -   [U3S2. Eventos](./U3S2_eventos.md)
 -   [U3S3. Formularios](./U3S3_formularios.md)
+-   [U3S5. Expresiones regulares](./U3S5_regexp.md)
+-   [U3S5. Almacenamiento en el navegador](./U3S5_almacenamiento.md)
