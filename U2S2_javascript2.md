@@ -231,7 +231,7 @@ Código inicial:
 
 class Libro {
 
-    constructor(titulo, autor, anio, disponible) {
+    constructor(titulo, autor, anyo, disponible) {
         // Inicializar las propiedades
     }
 
